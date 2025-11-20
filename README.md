@@ -73,4 +73,4 @@
 MIT
 
 ---
-*Built with ❤️ by [Your Name]*
+*Built with ❤️ by ME*
